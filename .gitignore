@@ -1,0 +1,26 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Fichiers de configuration sensibles
+.env
+*.local
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs, rapports d'exécution et checkpoints
+logs/
+reports/
+checkpoints/
+
+# Scripts temporaires de diagnostic
+test_bing_raw.py
+
+# IDEs
+.vscode/
+.idea/
